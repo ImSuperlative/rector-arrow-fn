@@ -11,7 +11,7 @@
     },
     "autoload": {
         "psr-4": {
-            "Rector\\": "src/"
+            "ImSuperlative\\RectorArrowFn\\": "src/"
         }
     },
     "extra": {

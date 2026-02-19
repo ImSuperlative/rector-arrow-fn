@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Rector;
+namespace ImSuperlative\RectorArrowFn;
 
 use PhpParser\Node;
 use PhpParser\Node\Expr\ArrowFunction;
